@@ -1,0 +1,32 @@
+[
+    {
+        "file_name": "CT_Scan_Report_2024.pdf",
+        "description": "CT Scan Report",
+        "uploaded_at": "2024-12-15T10:30:00.000Z",
+        "text": "CT scan of chest shows normal lung fields. No evidence of pneumonia or other pathology. Heart size normal. Recommendation: Continue current treatment.",
+        "medicine_info": {
+            "medicines": [],
+            "instructions": []
+        }
+    },
+    {
+        "file_name": "Blood_Test_Results_Nov2024.pdf",
+        "description": "Blood Test Report",
+        "uploaded_at": "2024-11-28T14:15:00.000Z",
+        "text": "Complete Blood Count: Hemoglobin 14.2 g/dL, WBC 7500/μL, Platelets 250,000/μL. All values within normal range. Glucose 95 mg/dL. Cholesterol 180 mg/dL.",
+        "medicine_info": {
+            "medicines": [],
+            "instructions": []
+        }
+    },
+    {
+        "file_name": "Prescription_Dr_Smith.jpg",
+        "description": "Prescription",
+        "uploaded_at": "2024-11-20T09:45:00.000Z",
+        "text": "Patient: John Doe. Diagnosis: Hypertension. Medications: Lisinopril 10mg once daily, Metformin 500mg twice daily. Follow up in 3 months.",
+        "medicine_info": {
+            "medicines": ["Lisinopril 10mg", "Metformin 500mg"],
+            "instructions": ["once daily", "twice daily"]
+        }
+    }
+]

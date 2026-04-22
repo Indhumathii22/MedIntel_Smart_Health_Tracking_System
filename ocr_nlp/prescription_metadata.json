@@ -1,0 +1,905 @@
+[
+  {
+    "filename": "1.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient complains of fever and headache for 3 days. Prescribed paracetamol and rest.",
+    "symptoms": ["fever", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "2.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Reports persistent cough and chest pain. Doctor suspects infection and advised antibiotics.",
+    "symptoms": ["cough", "pain"],
+    "diseases": ["infection"]
+  },
+  {
+    "filename": "3.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient with fatigue and dizziness. Continued metformin medication.",
+    "symptoms": ["fatigue", "dizziness"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "4.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Severe headache and mild fever. Recommended CT scan to rule out complications.",
+    "symptoms": ["headache", "fever"],
+    "diseases": []
+  },
+  {
+    "filename": "5.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with cough and breathing difficulty. Prescribed inhaler treatment.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "6.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension follow-up. Reports dizziness in the morning. Adjusted dosage of BP tablets.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "7.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms including fever, cough, and body pain. Advised bed rest and fluids.",
+    "symptoms": ["fever", "cough", "pain"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "8.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold and sore throat with mild cough. Prescribed antihistamines.",
+    "symptoms": ["cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "9.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient has headache and dizziness after long work hours. Suggested hydration.",
+    "symptoms": ["headache", "dizziness"],
+    "diseases": []
+  },
+  {
+    "filename": "10.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Infection suspected due to persistent fever and weakness. Given antibiotics.",
+    "symptoms": ["fever", "fatigue"],
+    "diseases": ["infection"]
+  },
+  {
+    "filename": "11.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetes review. Complains of fatigue and occasional headache. Blood sugar test advised.",
+    "symptoms": ["fatigue", "headache"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "12.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports dizziness. BP check recommended.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "13.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma case. Coughing worsened at night. Prescribed stronger inhaler.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "14.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Fever and cough for 2 days. Doctor suspects cold. Suggested warm fluids.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "15.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient with flu symptoms: fever, headache, and body pain. Paracetamol given.",
+    "symptoms": ["fever", "headache", "pain"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "16.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Complains of dizziness and chest pain. ECG advised to rule out hypertension issues.",
+    "symptoms": ["dizziness", "pain"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "17.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold and mild cough. Prescribed syrup and rest.",
+    "symptoms": ["cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "18.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Headache and fatigue observed. Suggested better sleep schedule.",
+    "symptoms": ["headache", "fatigue"],
+    "diseases": []
+  },
+  {
+    "filename": "19.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with severe cough during night. Nebulizer treatment advised.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "20.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Infection suspected: fever, fatigue, and body pain. Started antibiotics.",
+    "symptoms": ["fever", "fatigue", "pain"],
+    "diseases": ["infection"]
+  },
+  {
+    "filename": "21.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient reports dizziness and weakness. Prescribed insulin adjustment.",
+    "symptoms": ["dizziness", "fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "22.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Severe hypertension with headache. Increased medication dosage.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "23.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient has flu symptoms: fever and cough. Given antiviral medicine.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "24.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold with mild cough. Recommended steam inhalation.",
+    "symptoms": ["cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "25.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Persistent fatigue and mild dizziness. Advised blood test to check diabetes.",
+    "symptoms": ["fatigue", "dizziness"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "26.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with cough during physical activity. Inhaler dosage increased.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "27.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Fever and severe body pain. Infection suspected. Paracetamol and antibiotics prescribed.",
+    "symptoms": ["fever", "pain"],
+    "diseases": ["infection"]
+  },
+  {
+    "filename": "28.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension follow-up. Reports headache. Advised regular BP check.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "29.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms: fever, cough, headache. Given antiviral tablets.",
+    "symptoms": ["fever", "cough", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "30.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient has cold with cough and mild dizziness. Recommended hydration.",
+    "symptoms": ["cough", "dizziness"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "31.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient with diabetes. Reports fatigue after meals. Blood sugar monitoring advised.",
+    "symptoms": ["fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "32.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Fever and cough for 4 days. Doctor suspects flu. Bed rest recommended.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "33.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports dizziness and headache. Adjusted BP medication.",
+    "symptoms": ["dizziness", "headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "34.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient has cough during exercise. Nebulizer suggested.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "35.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold and mild fever observed. Prescribed antihistamines and rest.",
+    "symptoms": ["fever"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "36.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Complains of headache and fatigue due to work stress. Suggested relaxation.",
+    "symptoms": ["headache", "fatigue"],
+    "diseases": []
+  },
+  {
+    "filename": "37.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Infection suspected with fever and body pain. Antibiotics prescribed.",
+    "symptoms": ["fever", "pain"],
+    "diseases": ["infection"]
+  },
+  {
+    "filename": "38.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient complains of dizziness and weakness. Blood test advised.",
+    "symptoms": ["dizziness", "fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "39.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension follow-up. Headache persists. Increased dosage suggested.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "40.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with chronic cough. Prescribed inhaler.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "41.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold with cough and dizziness. Advised hydration and steam inhalation.",
+    "symptoms": ["cough", "dizziness"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "42.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms: fever, fatigue, and mild headache. Rest recommended.",
+    "symptoms": ["fever", "fatigue", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "43.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient reports dizziness. Hypertension suspected. ECG advised.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "44.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma with cough worsening in winter. Prescribed steroids.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "45.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient with fatigue and dizziness after medication. Adjusted dose.",
+    "symptoms": ["fatigue", "dizziness"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "46.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu-like illness with fever and body pain. Paracetamol prescribed.",
+    "symptoms": ["fever", "pain"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "47.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold symptoms: cough and sore throat. Given antihistamines.",
+    "symptoms": ["cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "48.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports headache. BP levels high. Dosage adjusted.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "49.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with cough at night. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "50.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic case. Fatigue reported. Recommended regular exercise.",
+    "symptoms": ["fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "51.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu patient with fever, headache, and cough. Prescribed antiviral medication.",
+    "symptoms": ["fever", "headache", "cough"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "52.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold and mild fever observed. Recommended syrup and hydration.",
+    "symptoms": ["fever"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "53.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension with dizziness in mornings. BP checked. Dosage changed.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "54.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma with cough during cold weather. Prescribed bronchodilator.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "55.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic with headache and fatigue. Regular sugar monitoring advised.",
+    "symptoms": ["headache", "fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "56.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient has fever and severe body pain. Infection suspected.",
+    "symptoms": ["fever", "pain"],
+    "diseases": ["infection"]
+  },
+  {
+    "filename": "57.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold symptoms with mild cough. Antihistamines prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "58.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu patient with fatigue and fever. Bed rest suggested.",
+    "symptoms": ["fever", "fatigue"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "59.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension follow-up. Dizziness reported. Adjusted medication.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "60.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient reports severe cough. Prescribed inhaler refill.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "61.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient with fatigue after walking. Blood sugar monitoring advised.",
+    "symptoms": ["fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "62.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms: fever, cough, and weakness. Paracetamol prescribed.",
+    "symptoms": ["fever", "cough", "fatigue"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "63.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient complains of headache and dizziness. Dosage changed.",
+    "symptoms": ["headache", "dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "64.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma with cough during night. Prescribed inhaler and steam therapy.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "65.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold symptoms with fever and cough. Prescribed syrup and rest.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "66.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient reports headache and fatigue after stress. Advised relaxation.",
+    "symptoms": ["headache", "fatigue"],
+    "diseases": []
+  },
+  {
+    "filename": "67.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Fever and body pain due to infection. Antibiotics given.",
+    "symptoms": ["fever", "pain"],
+    "diseases": ["infection"]
+  },
+  {
+    "filename": "68.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient with dizziness and weakness. Insulin adjustment prescribed.",
+    "symptoms": ["dizziness", "fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "69.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension follow-up. Headache persists. Increased dosage advised.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "70.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma case. Cough during cold weather. Prescribed bronchodilator.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "71.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold with dizziness and mild cough. Advised hydration.",
+    "symptoms": ["cough", "dizziness"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "72.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms include fever, fatigue, and headache. Rest recommended.",
+    "symptoms": ["fever", "fatigue", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "73.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports dizziness. ECG checkup advised.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "74.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma with frequent cough at night. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "75.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient with fatigue after meals. Diet change suggested.",
+    "symptoms": ["fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "76.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms: fever and cough for 2 days. Rest and fluids advised.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "77.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension case with headache. BP check scheduled.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "78.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with cough and breathing trouble. Prescribed inhaler.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "79.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold with cough and sore throat. Syrup prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "80.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Patient reports fatigue and headache due to long work hours.",
+    "symptoms": ["fatigue", "headache"],
+    "diseases": []
+  },
+  {
+    "filename": "81.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Infection case with fever and body pain. Prescribed antibiotics.",
+    "symptoms": ["fever", "pain"],
+    "diseases": ["infection"]
+  },
+  {
+    "filename": "82.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient complains of dizziness in mornings. Adjusted insulin.",
+    "symptoms": ["dizziness"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "83.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports headache. BP check suggested.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "84.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with cough during physical exertion. Prescribed inhaler.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "85.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold with fever and mild cough. Advised rest and fluids.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "86.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms: headache, fatigue, and fever. Antiviral tablets prescribed.",
+    "symptoms": ["headache", "fatigue", "fever"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "87.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports dizziness at night. Adjusted medication.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "88.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma case with chronic cough. Nebulizer treatment prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "89.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient with fatigue and weakness. Prescribed dietary changes.",
+    "symptoms": ["fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "90.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu case: fever, cough, and headache for 2 days. Paracetamol prescribed.",
+    "symptoms": ["fever", "cough", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "91.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension follow-up. Patient reports headache. Medication continued.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "92.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma with cough during winter season. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "93.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold case with fever and dizziness. Paracetamol advised.",
+    "symptoms": ["fever", "dizziness"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "94.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu patient with headache, fatigue, and fever. Antiviral medicine prescribed.",
+    "symptoms": ["headache", "fatigue", "fever"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "95.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient complains of dizziness. ECG recommended.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "96.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with chronic cough. Prescribed nebulizer therapy.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "97.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient reports fatigue after meals. Diet plan adjusted.",
+    "symptoms": ["fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "98.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms include cough, fever, and headache. Rest recommended.",
+    "symptoms": ["cough", "fever", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "99.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension case with headache and mild dizziness. BP monitored.",
+    "symptoms": ["headache", "dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "100.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient reports night cough. Inhaler usage increased.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "101.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold with mild cough and sore throat. Prescribed syrup.",
+    "symptoms": ["cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "102.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu case with fever, fatigue, and headache. Advised rest and fluids.",
+    "symptoms": ["fever", "fatigue", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "103.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports headache. Medication dosage adjusted.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "104.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma case with cough during physical exertion. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "105.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient reports dizziness in the mornings. Insulin adjusted.",
+    "symptoms": ["dizziness"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "106.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms: fever and cough for 3 days. Rest advised.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "107.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension case with dizziness and headache. ECG recommended.",
+    "symptoms": ["dizziness", "headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "108.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient reports cough with breathing issues. Prescribed nebulizer.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "109.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold case with fever and cough. Syrup and rest advised.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "110.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu case with headache, fatigue, and fever. Antiviral prescribed.",
+    "symptoms": ["headache", "fatigue", "fever"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "111.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports dizziness. BP check scheduled.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "112.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with chronic cough. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "113.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient reports fatigue during evenings. Diet changed.",
+    "symptoms": ["fatigue"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "114.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu case: fever, cough, and headache. Advised rest.",
+    "symptoms": ["fever", "cough", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "115.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension follow-up. Patient reports headache. Medication continued.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "116.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with cough at night. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "117.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold with mild fever and dizziness. Rest advised.",
+    "symptoms": ["fever", "dizziness"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "118.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms: fatigue, cough, and fever. Antiviral given.",
+    "symptoms": ["fatigue", "cough", "fever"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "119.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension case with headache and dizziness. ECG scheduled.",
+    "symptoms": ["headache", "dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "120.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient reports cough in the morning. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "121.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold case with cough and mild fever. Prescribed syrup.",
+    "symptoms": ["cough", "fever"],
+    "diseases": ["cold"]
+  },
+  {
+    "filename": "122.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu symptoms: headache, fatigue, and fever. Rest recommended.",
+    "symptoms": ["headache", "fatigue", "fever"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "123.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension patient reports dizziness. BP monitoring scheduled.",
+    "symptoms": ["dizziness"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "124.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma patient with cough during sleep. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "125.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Diabetic patient reports fatigue and dizziness. Diet adjusted.",
+    "symptoms": ["fatigue", "dizziness"],
+    "diseases": ["diabetes"]
+  },
+  {
+    "filename": "126.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Flu with fever, cough, and headache. Antiviral medication prescribed.",
+    "symptoms": ["fever", "cough", "headache"],
+    "diseases": ["flu"]
+  },
+  {
+    "filename": "127.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Hypertension follow-up with headache. Medication adjusted.",
+    "symptoms": ["headache"],
+    "diseases": ["hypertension"]
+  },
+  {
+    "filename": "128.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Asthma case with cough and mild breathing difficulty. Inhaler prescribed.",
+    "symptoms": ["cough"],
+    "diseases": ["asthma"]
+  },
+  {
+    "filename": "129.jpg",
+    "folder": "handwritten_prescriptions",
+    "text": "Cold with mild fever and cough. Rest and hydration advised.",
+    "symptoms": ["fever", "cough"],
+    "diseases": ["cold"]
+  }
+  ]
